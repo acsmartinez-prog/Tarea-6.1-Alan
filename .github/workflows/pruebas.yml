@@ -36,7 +36,7 @@ jobs:
 
         #5. Construir imagen de Docker
     - name: Construir  imagen de docker
-      run: docker build -t ghcr.io/acsmartinez-prog/Tarea-6.1-Alan:1.0.0 .
+      run: docker build -t ghcr.io/acsmartinez-prog/tarea-6.1-alan:1.0.0 .
 
         #6. Login a GitHub se debe crear la variable o secret MIMI_PATH
     - name: Login en GitHub Registry
@@ -44,7 +44,7 @@ jobs:
 
         #7. Subir imagen a GitHub Registry
     - name: publicar la imagen en GitHub Registry
-      run: docker push ghcr.io/acsmartinez-prog/Tarea-6.1-Alan:1.0.0
+      run: docker push ghcr.io/acsmartinez-prog/tarea-6.1-alan:1.0.0
 
 
 
